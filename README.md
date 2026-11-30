@@ -25,8 +25,5 @@ My goal is to leverage my multidisciplinary background to build robust, intellig
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/scipy/scipy.org/main/static/images/logo.svg" alt="SciPy" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="40" height="40"/>
-<img src="https://avatars.githubusercontent.com/u/10980946?s=200&v=4"
-     alt="CVXPY"
-     width="40"
-     height="40"/>  <img src="https://raw.githubusercontent.com/casadi/promo/master/logo_2017_horizontal.svg" alt="CasADi" height="40"/>
+  <img src="https://raw.githubusercontent.com/casadi/promo/master/logo_2017_horizontal.svg" alt="CasADi" height="40"/>
 </p>
