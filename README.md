@@ -4,7 +4,7 @@ My goal is to leverage my multidisciplinary background to build robust, intellig
 
 ## GitHub Statistics
 
-![Most Used Languages](stats.svg)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=akamariadis&layout=compact&theme=dark&langs_count=5&hide=jupyter%20notebook)
 
 ## Languages
 
