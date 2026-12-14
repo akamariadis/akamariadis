@@ -4,7 +4,7 @@ My goal is to leverage my multidisciplinary background to build robust, intellig
 
 ## GitHub Statistics
 
-![Most Used Languages](https://YOUR-INSTANCE-URL/api/top-langs/?username=akamariadis&layout=compact&theme=dark&langs_count=6&exclude_repo=Machine-Learning-NTUA)
+![Most Used Languages](stats.svg)
 
 ## Languages
 
