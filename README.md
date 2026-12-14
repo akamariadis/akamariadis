@@ -4,7 +4,7 @@ My goal is to leverage my multidisciplinary background to build robust, intellig
 
 ## GitHub Statistics
 
-![Most Used Languages](./profile/update-stats.yml)
+![Most Used Languages](./profile/stats.svg)
 
 ## Languages
 
